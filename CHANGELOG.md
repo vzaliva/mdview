@@ -1,14 +1,18 @@
 # Changelog
 
-Notable changes to mdview.  The package has not been released yet; this
-file starts with the review of the view keys (issue #1).  Earlier history
-is in `git log`.
+Notable changes to mdview.  This file starts with the review of the view
+keys (issue #1).  Earlier history is in `git log`.
 
-## Unreleased
+## 0.1.1 - 2026-12-07
 
 ### Changed
 
 - The repository is now `vzaliva/mdview` (it was `emacs-md-render`).
+
+## 0.1.0 - 2026-11-09
+
+### Changed
+
 - The keys of the rendered view are now the `C-c` chords that
   outline-mode, org-mode and markdown-mode use for the same action:
   `C-c C-n` / `C-c C-p` headings, `C-c C-j` table of contents, `C-c C-o`

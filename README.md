@@ -53,7 +53,7 @@ images become placeholders:
 
 ## Status
 
-The package is functional and tested but not yet released.  What works
+The package is functional and tested.  What works
 today: a from-scratch CommonMark 0.31 parser with the GFM extensions
 (tables, strikethrough, task lists, footnotes, bare-URL autolinks; 647 of
 the 652 CommonMark spec examples pass, see `make commonmark`), the full
