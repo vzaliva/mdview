@@ -51,7 +51,7 @@ def fibonacci(count):
 ```
 
 ```sh
-git clone https://github.com/vzaliva/emacs-md-render && cd emacs-md-render
+git clone https://github.com/vzaliva/mdview && cd mdview
 make check
 ```
 

@@ -104,7 +104,7 @@ git:
 
 ```elisp
 (unless (package-installed-p 'mdview)
-  (package-vc-install '(mdview :url "https://github.com/vzaliva/emacs-md-render")))
+  (package-vc-install '(mdview :url "https://github.com/vzaliva/mdview")))
 
 (use-package mdview
   :commands (mdview mdview-file mdview-toggle mdview-mode)
@@ -117,15 +117,10 @@ To open Markdown files rendered, add (it works before mdview is loaded):
 (setq mdview-initial-view 'view)
 ```
 
-Name the package explicitly, as above.  Given only the URL,
-`package-vc-install` names the package after the repository
-(`emacs-md-render`), so a `(package-installed-p 'mdview)` guard is never
-true: Emacs then re-runs the install at every start, asks "Overwrite
-previous checkout for package `emacs-md-render'?", and if you decline the
-error aborts the rest of your init file (themes, fonts and all).  If you
-already installed it the URL-only way, either guard on
-`'emacs-md-render` instead, or remove that package (`M-x package-delete`)
-and reinstall with the snippet above; otherwise both copies get activated.
+The repository used to be called `emacs-md-render`.  If you installed it
+then by giving `package-vc-install` only the URL, your copy is a package
+named `emacs-md-render`: remove it (`M-x package-delete`) before
+installing with the snippet above, otherwise both copies get activated.
 
 If you use [md-mode](https://github.com/yibie/md-mode), which already binds
 `C-c C-v` to its own in-place renderer, rebind it to `mdview-toggle`:

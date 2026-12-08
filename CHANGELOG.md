@@ -8,6 +8,7 @@ is in `git log`.
 
 ### Changed
 
+- The repository is now `vzaliva/mdview` (it was `emacs-md-render`).
 - The keys of the rendered view are now the `C-c` chords that
   outline-mode, org-mode and markdown-mode use for the same action:
   `C-c C-n` / `C-c C-p` headings, `C-c C-j` table of contents, `C-c C-o`

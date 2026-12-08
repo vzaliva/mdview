@@ -19,9 +19,9 @@
 ;; resolve), then poll for the report; it opens a frame briefly and
 ;; kills that Emacs when done:
 ;;
-;;   emacs -Q -L /path/to/emacs-md-render \
-;;         -l /path/to/emacs-md-render/scripts/gui-check.el \
-;;         --eval '(mdview-gui-check "/path/to/emacs-md-render/test/fixtures/showcase.md" "/tmp/mdview-gui-report.txt")' &
+;;   emacs -Q -L /path/to/mdview \
+;;         -l /path/to/mdview/scripts/gui-check.el \
+;;         --eval '(mdview-gui-check "/path/to/mdview/test/fixtures/showcase.md" "/tmp/mdview-gui-report.txt")' &
 ;;
 ;; The check is driven by timers rather than by a blocking wait loop:
 ;; `mdview-gui-check' returns immediately and the rendering, the polling

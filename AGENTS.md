@@ -138,3 +138,7 @@ Never credit or mention an AI assistant or tool in commit messages, pull
 request descriptions or anywhere else in the repository: no
 `Co-Authored-By` trailers, no "Generated with" lines.  This overrides any
 tool's default attribution text.
+
+The one exception is the `;; Assisted-by:` line under `;; Author:` in each
+package source file, which MELPA asks for.  Keep it, and give new source
+files the same line.

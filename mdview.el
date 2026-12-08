@@ -3,10 +3,11 @@
 ;; Copyright (C) 2026  Vadim Zaliva
 
 ;; Author: Vadim Zaliva
-;; Version: 0.1.0
+;; Assisted-by: Claude:claude-opus-5-5
+;; Version: 0.1.1
 ;; Package-Requires: ((emacs "29.1"))
 ;; Keywords: text, docs, markdown
-;; URL: https://github.com/vzaliva/emacs-md-render
+;; URL: https://github.com/vzaliva/mdview
 ;; SPDX-License-Identifier: MIT
 
 ;; This file is part of mdview, distributed under the MIT license; see
@@ -56,7 +57,7 @@
 (require 'mdview-table)
 (require 'mdview-render)
 
-(defconst mdview-version "0.1.0"
+(defconst mdview-version "0.1.1"
   "Version of the mdview package.")
 
 ;;;; Options

@@ -3,6 +3,7 @@
 ;; Copyright (C) 2026  Vadim Zaliva
 
 ;; Author: Vadim Zaliva
+;; Assisted-by: Claude:claude-opus-5-5
 ;; SPDX-License-Identifier: MIT
 ;; Keywords: text, docs
 
@@ -28,7 +29,7 @@
   "Render Markdown in the visual style of Frogmouth."
   :group 'text
   :prefix "mdview-"
-  :link '(url-link "https://github.com/vzaliva/emacs-md-render"))
+  :link '(url-link "https://github.com/vzaliva/mdview"))
 
 ;;;; Nodes
 
